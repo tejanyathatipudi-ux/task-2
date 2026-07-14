@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #eef3f9;
+      scroll-behavior: smooth;
+    }
+
+    .topbar {
+      background: linear-gradient(90deg, #0d6efd, #4f46e5);
+    }
+
+    .profile-shell {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .profile-card {
+      border: 0;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+    }
+
+    .profile-banner {
+      background: linear-gradient(135deg, #0d6efd, #6f42c1);
+      min-height: 140px;
+    }
+
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-top: -70px;
+      background: #fff;
+      box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+    }
+
+    .label {
+      color: #6c757d;
+      font-size: .85rem;
+    }
+
+    .info-box {
+      background: #f8f9fc;
+      border-radius: 14px;
+      padding: 14px 16px;
+      height: 100%;
+    }
+
+    footer {
+      background: #111827;
+      color: #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark topbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Student Profile</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container profile-shell" style="padding-top: 95px;">
+    <section id="home" class="py-4">
+      <div class="card profile-card">
+        <div class="profile-banner"></div>
+        <div class="card-body text-center pt-0 pb-4 px-4 px-md-5">
+          <img src="teja2.jpeg" alt="Student Photo" class="profile-photo">
+          <h2 class="mt-4 mb-1">Tejanya Thatipudi</h2>
+          <p class="text-muted mb-4">B.Tech - Information Technology</p>
+
+          <div class="row g-3 text-start">
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="label">Roll Number</div>
+                <div class="fw-semibold">A24126511053</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="label">Branch</div>
+                <div class="fw-semibold">IT</div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="info-box">
+                <div class="label">Email ID</div>
+                <div class="fw-semibold">tejanya@gmail.com</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#about" class="btn btn-primary btn-lg mt-4 px-4">View Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-4">
+      <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-body p-4 p-md-5">
+          <h3 class="mb-4">Academic Details</h3>
+          <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle mb-0">
+              <thead class="table-primary">
+                <tr>
+                  <th>Subject Name</th>
+                  <th>Internal Marks</th>
+                  <th>External Marks</th>
+                  <th>Total Marks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Web Technologies</td>
+                  <td>18</td>
+                  <td>72</td>
+                  <td>90</td>
+                </tr>
+                <tr>
+                  <td>Network Security</td>
+                  <td>17</td>
+                  <td>68</td>
+                  <td>85</td>
+                </tr>
+                <tr>
+                  <td>Quantum Computing</td>
+                  <td>16</td>
+                  <td>70</td>
+                  <td>86</td>
+                </tr>
+                <tr>
+                  <td>Open electives</td>
+                  <td>19</td>
+                  <td>73</td>
+                  <td>92</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-4">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="card border-0 shadow-sm rounded-4">
+            <div class="card-body p-4">
+              <h3 class="mb-3">Contact</h3>
+              <p class="mb-2"><strong>College Name:</strong> Anil Neerukonda Institute of Technology and Sciences</p>
+              <p class="mb-2"><strong>Email:</strong> tejanya@gmail.com</p>
+              <p class="mb-0"><strong>Phone:</strong> +91 98765 43210</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-3 mt-4">
+    <div class="container">
+      <div>Anil Neerukonda Institute of Technology and Sciences</div>
+      <small>© 2026 All Rights Reserved</small>
+    </div>
+    </p>
+
+        <a href="https://github.com/tejanyathatipudi-ux" target="_blank">GitHub</a>
+
+        |
+
+        <a href="https://www.linkedin.com/in/tejanya-thatipudi-4514b23b4/" target="_blank">LinkedIn</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
